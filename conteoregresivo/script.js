@@ -1,4 +1,6 @@
-const endDate = new Date("2027-01-01T00:00:00");
+
+
+const endDate = new Date((new Date().getFullYear() + 1) + "-01-01T00:00:00");
 
 function actualizar() {
     const ahora = new Date();
